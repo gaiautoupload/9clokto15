@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T18:21:09+08:00",
+  "generated_at": "2026-11-30T18:21:08+08:00",
   "point_in_time": true,
   "broker_data_cutoff": "事件日前一完整交易日",
   "definitions": {
@@ -35,10 +35,10 @@
         "win_rate_pct": 46.1
       },
       "20d": {
-        "samples": 2018,
-        "mean_pct": 6.21,
-        "median_pct": -0.98,
-        "win_rate_pct": 46.8
+        "samples": 2020,
+        "mean_pct": 6.19,
+        "median_pct": -0.99,
+        "win_rate_pct": 46.7
       }
     },
     "new_build": {
@@ -68,10 +68,10 @@
         "win_rate_pct": 47.7
       },
       "20d": {
-        "samples": 904,
-        "mean_pct": 5.86,
-        "median_pct": -0.15,
-        "win_rate_pct": 49.8
+        "samples": 905,
+        "mean_pct": 5.84,
+        "median_pct": -0.17,
+        "win_rate_pct": 49.7
       }
     },
     "multi_build": {
@@ -101,10 +101,10 @@
         "win_rate_pct": 47.3
       },
       "20d": {
-        "samples": 275,
-        "mean_pct": 6.17,
-        "median_pct": -0.19,
-        "win_rate_pct": 49.5
+        "samples": 276,
+        "mean_pct": 6.08,
+        "median_pct": -0.24,
+        "win_rate_pct": 49.3
       }
     },
     "high_accuracy_add": {
@@ -2364,7 +2364,7 @@
       "return_3d_pct": -3.87,
       "return_5d_pct": -6.74,
       "return_10d_pct": -9.51,
-      "return_20d_pct": null,
+      "return_20d_pct": -17.97,
       "max_5d_pct": 4.58,
       "min_5d_pct": -10.17,
       "broker_signal": {
@@ -2389,7 +2389,7 @@
       "return_3d_pct": -4.06,
       "return_5d_pct": -5.34,
       "return_10d_pct": -3.5,
-      "return_20d_pct": null,
+      "return_20d_pct": -8.15,
       "max_5d_pct": 9.31,
       "min_5d_pct": -8.87,
       "broker_signal": {
