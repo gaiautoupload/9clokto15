@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T18:21:07+08:00",
+  "generated_at": "2026-12-02T18:21:01+08:00",
   "point_in_time": true,
   "broker_data_cutoff": "事件日前一完整交易日",
   "definitions": {
@@ -9,9 +9,9 @@
   },
   "groups": {
     "all_first_breakouts": {
-      "count": 2062,
+      "count": 2064,
       "1d": {
-        "samples": 2058,
+        "samples": 2059,
         "mean_pct": 4.65,
         "median_pct": 2.88,
         "win_rate_pct": 68.1
@@ -35,10 +35,10 @@
         "win_rate_pct": 46.1
       },
       "20d": {
-        "samples": 2020,
-        "mean_pct": 6.19,
+        "samples": 2021,
+        "mean_pct": 6.23,
         "median_pct": -0.99,
-        "win_rate_pct": 46.7
+        "win_rate_pct": 46.8
       }
     },
     "new_build": {
@@ -68,10 +68,10 @@
         "win_rate_pct": 47.7
       },
       "20d": {
-        "samples": 905,
-        "mean_pct": 5.84,
-        "median_pct": -0.17,
-        "win_rate_pct": 49.7
+        "samples": 906,
+        "mean_pct": 5.92,
+        "median_pct": -0.15,
+        "win_rate_pct": 49.8
       }
     },
     "multi_build": {
@@ -108,7 +108,7 @@
       }
     },
     "high_accuracy_add": {
-      "count": 1213,
+      "count": 1214,
       "1d": {
         "samples": 1210,
         "mean_pct": 4.67,
@@ -175,56 +175,6 @@
     }
   },
   "events": [
-    {
-      "stock_id": "7530",
-      "name": "鋒魁科技",
-      "event_date": "20260828",
-      "trigger_pct_proxy": 17.96,
-      "event_vwap": 38.13,
-      "event_volume_lots": 454.25,
-      "volume_multiple": 3.25,
-      "prior_range_pct": 11.47,
-      "mature_5d": true,
-      "return_1d_pct": -1.78,
-      "return_3d_pct": 1.02,
-      "return_5d_pct": 2.2,
-      "return_10d_pct": -6.35,
-      "return_20d_pct": -8.18,
-      "max_5d_pct": 5.69,
-      "min_5d_pct": -2.96,
-      "broker_signal": {
-        "qualified_brokers": 13,
-        "new_build_count": 0,
-        "multi_build": false,
-        "high_accuracy_add": true,
-        "largest_capital_share_pct": 35.0
-      }
-    },
-    {
-      "stock_id": "6980",
-      "name": "鐳洋科技",
-      "event_date": "20260831",
-      "trigger_pct_proxy": 15.28,
-      "event_vwap": 129.97,
-      "event_volume_lots": 106.619,
-      "volume_multiple": 2.57,
-      "prior_range_pct": 11.4,
-      "mature_5d": true,
-      "return_1d_pct": 3.45,
-      "return_3d_pct": -2.45,
-      "return_5d_pct": -6.51,
-      "return_10d_pct": -6.96,
-      "return_20d_pct": -3.37,
-      "max_5d_pct": 6.95,
-      "min_5d_pct": -7.67,
-      "broker_signal": {
-        "qualified_brokers": 14,
-        "new_build_count": 0,
-        "multi_build": false,
-        "high_accuracy_add": true,
-        "largest_capital_share_pct": 51.4
-      }
-    },
     {
       "stock_id": "6673",
       "name": "和詮",
@@ -2389,7 +2339,7 @@
       "return_3d_pct": -0.5,
       "return_5d_pct": 4.41,
       "return_10d_pct": 11.84,
-      "return_20d_pct": null,
+      "return_20d_pct": 81.23,
       "max_5d_pct": 13.98,
       "min_5d_pct": -6.68,
       "broker_signal": {
@@ -2660,7 +2610,7 @@
       "volume_multiple": 2.54,
       "prior_range_pct": 14.66,
       "mature_5d": false,
-      "return_1d_pct": null,
+      "return_1d_pct": 4.84,
       "return_3d_pct": null,
       "return_5d_pct": null,
       "return_10d_pct": null,
@@ -2673,6 +2623,56 @@
         "multi_build": false,
         "high_accuracy_add": false,
         "largest_capital_share_pct": 45.2
+      }
+    },
+    {
+      "stock_id": "4197",
+      "name": "暐世",
+      "event_date": "20261202",
+      "trigger_pct_proxy": 25.71,
+      "event_vwap": 8.17,
+      "event_volume_lots": 68.103,
+      "volume_multiple": 2.82,
+      "prior_range_pct": 11.14,
+      "mature_5d": false,
+      "return_1d_pct": null,
+      "return_3d_pct": null,
+      "return_5d_pct": null,
+      "return_10d_pct": null,
+      "return_20d_pct": null,
+      "max_5d_pct": null,
+      "min_5d_pct": null,
+      "broker_signal": {
+        "qualified_brokers": 1,
+        "new_build_count": 0,
+        "multi_build": false,
+        "high_accuracy_add": false,
+        "largest_capital_share_pct": 100
+      }
+    },
+    {
+      "stock_id": "2071",
+      "name": "震南鐵",
+      "event_date": "20261202",
+      "trigger_pct_proxy": 15.34,
+      "event_vwap": 18.24,
+      "event_volume_lots": 966.119,
+      "volume_multiple": 19.96,
+      "prior_range_pct": 9.91,
+      "mature_5d": false,
+      "return_1d_pct": null,
+      "return_3d_pct": null,
+      "return_5d_pct": null,
+      "return_10d_pct": null,
+      "return_20d_pct": null,
+      "max_5d_pct": null,
+      "min_5d_pct": null,
+      "broker_signal": {
+        "qualified_brokers": 6,
+        "new_build_count": 0,
+        "multi_build": false,
+        "high_accuracy_add": true,
+        "largest_capital_share_pct": 43.7
       }
     }
   ]
