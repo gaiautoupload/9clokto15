@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T18:21:01+08:00",
+  "generated_at": "2026-12-03T18:21:15+08:00",
   "point_in_time": true,
   "broker_data_cutoff": "事件日前一完整交易日",
   "definitions": {
@@ -9,11 +9,11 @@
   },
   "groups": {
     "all_first_breakouts": {
-      "count": 2064,
+      "count": 2066,
       "1d": {
-        "samples": 2059,
-        "mean_pct": 4.65,
-        "median_pct": 2.88,
+        "samples": 2061,
+        "mean_pct": 4.66,
+        "median_pct": 2.89,
         "win_rate_pct": 68.1
       },
       "3d": {
@@ -23,9 +23,9 @@
         "win_rate_pct": 51.7
       },
       "5d": {
-        "samples": 2052,
+        "samples": 2053,
         "mean_pct": 3.31,
-        "median_pct": -0.15,
+        "median_pct": -0.13,
         "win_rate_pct": 49.4
       },
       "10d": {
@@ -56,9 +56,9 @@
         "win_rate_pct": 51.7
       },
       "5d": {
-        "samples": 921,
+        "samples": 922,
         "mean_pct": 3.25,
-        "median_pct": 0.15,
+        "median_pct": 0.16,
         "win_rate_pct": 51.4
       },
       "10d": {
@@ -110,9 +110,9 @@
     "high_accuracy_add": {
       "count": 1214,
       "1d": {
-        "samples": 1210,
+        "samples": 1211,
         "mean_pct": 4.67,
-        "median_pct": 3.14,
+        "median_pct": 3.15,
         "win_rate_pct": 69.1
       },
       "3d": {
@@ -122,9 +122,9 @@
         "win_rate_pct": 52.4
       },
       "5d": {
-        "samples": 1204,
+        "samples": 1205,
         "mean_pct": 3.76,
-        "median_pct": -0.04,
+        "median_pct": -0.03,
         "win_rate_pct": 49.7
       },
       "10d": {
@@ -175,56 +175,6 @@
     }
   },
   "events": [
-    {
-      "stock_id": "6673",
-      "name": "和詮",
-      "event_date": "20260901",
-      "trigger_pct_proxy": 16.86,
-      "event_vwap": 14.97,
-      "event_volume_lots": 507.403,
-      "volume_multiple": 3.93,
-      "prior_range_pct": 18.4,
-      "mature_5d": true,
-      "return_1d_pct": 5.41,
-      "return_3d_pct": 2.81,
-      "return_5d_pct": 3.54,
-      "return_10d_pct": 4.07,
-      "return_20d_pct": 7.55,
-      "max_5d_pct": 10.22,
-      "min_5d_pct": -0.8,
-      "broker_signal": {
-        "qualified_brokers": 18,
-        "new_build_count": 0,
-        "multi_build": false,
-        "high_accuracy_add": true,
-        "largest_capital_share_pct": 50.6
-      }
-    },
-    {
-      "stock_id": "5267",
-      "name": "龍翩",
-      "event_date": "20260901",
-      "trigger_pct_proxy": 16.68,
-      "event_vwap": 48.66,
-      "event_volume_lots": 151.25,
-      "volume_multiple": 3.65,
-      "prior_range_pct": 17.23,
-      "mature_5d": true,
-      "return_1d_pct": 12.12,
-      "return_3d_pct": 17.37,
-      "return_5d_pct": 11.28,
-      "return_10d_pct": -4.3,
-      "return_20d_pct": -4.19,
-      "max_5d_pct": 30.7,
-      "min_5d_pct": 1.21,
-      "broker_signal": {
-        "qualified_brokers": 18,
-        "new_build_count": 2,
-        "multi_build": true,
-        "high_accuracy_add": true,
-        "largest_capital_share_pct": 32.3
-      }
-    },
     {
       "stock_id": "6775",
       "name": "穎台科技",
@@ -2584,14 +2534,14 @@
       "event_volume_lots": 125.179,
       "volume_multiple": 4.04,
       "prior_range_pct": 17.96,
-      "mature_5d": false,
+      "mature_5d": true,
       "return_1d_pct": 1.88,
       "return_3d_pct": 3.66,
-      "return_5d_pct": null,
+      "return_5d_pct": 4.09,
       "return_10d_pct": null,
       "return_20d_pct": null,
-      "max_5d_pct": null,
-      "min_5d_pct": null,
+      "max_5d_pct": 5.7,
+      "min_5d_pct": -1.02,
       "broker_signal": {
         "qualified_brokers": 5,
         "new_build_count": 1,
@@ -2635,7 +2585,7 @@
       "volume_multiple": 2.82,
       "prior_range_pct": 11.14,
       "mature_5d": false,
-      "return_1d_pct": null,
+      "return_1d_pct": 3.3,
       "return_3d_pct": null,
       "return_5d_pct": null,
       "return_10d_pct": null,
@@ -2660,7 +2610,7 @@
       "volume_multiple": 19.96,
       "prior_range_pct": 9.91,
       "mature_5d": false,
-      "return_1d_pct": null,
+      "return_1d_pct": 10.91,
       "return_3d_pct": null,
       "return_5d_pct": null,
       "return_10d_pct": null,
@@ -2673,6 +2623,56 @@
         "multi_build": false,
         "high_accuracy_add": true,
         "largest_capital_share_pct": 43.7
+      }
+    },
+    {
+      "stock_id": "5254",
+      "name": "欣訊科技",
+      "event_date": "20261203",
+      "trigger_pct_proxy": 27.5,
+      "event_vwap": 35.88,
+      "event_volume_lots": 97.795,
+      "volume_multiple": 13.0,
+      "prior_range_pct": 15.62,
+      "mature_5d": false,
+      "return_1d_pct": null,
+      "return_3d_pct": null,
+      "return_5d_pct": null,
+      "return_10d_pct": null,
+      "return_20d_pct": null,
+      "max_5d_pct": null,
+      "min_5d_pct": null,
+      "broker_signal": {
+        "qualified_brokers": 3,
+        "new_build_count": 0,
+        "multi_build": false,
+        "high_accuracy_add": false,
+        "largest_capital_share_pct": 97.6
+      }
+    },
+    {
+      "stock_id": "6816",
+      "name": "捷智商訊",
+      "event_date": "20261203",
+      "trigger_pct_proxy": 20.15,
+      "event_vwap": 37.87,
+      "event_volume_lots": 67.208,
+      "volume_multiple": 12.91,
+      "prior_range_pct": 18.98,
+      "mature_5d": false,
+      "return_1d_pct": null,
+      "return_3d_pct": null,
+      "return_5d_pct": null,
+      "return_10d_pct": null,
+      "return_20d_pct": null,
+      "max_5d_pct": null,
+      "min_5d_pct": null,
+      "broker_signal": {
+        "qualified_brokers": 0,
+        "new_build_count": 0,
+        "multi_build": false,
+        "high_accuracy_add": false,
+        "largest_capital_share_pct": 100
       }
     }
   ]
