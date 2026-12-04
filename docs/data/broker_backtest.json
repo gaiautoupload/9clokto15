@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T18:21:15+08:00",
+  "generated_at": "2026-12-04T18:21:11+08:00",
   "point_in_time": true,
   "broker_data_cutoff": "事件日前一完整交易日",
   "definitions": {
@@ -9,17 +9,17 @@
   },
   "groups": {
     "all_first_breakouts": {
-      "count": 2066,
+      "count": 2068,
       "1d": {
-        "samples": 2061,
+        "samples": 2063,
         "mean_pct": 4.66,
-        "median_pct": 2.89,
-        "win_rate_pct": 68.1
+        "median_pct": 2.91,
+        "win_rate_pct": 68.2
       },
       "3d": {
-        "samples": 2055,
+        "samples": 2056,
         "mean_pct": 3.51,
-        "median_pct": 0.37,
+        "median_pct": 0.38,
         "win_rate_pct": 51.7
       },
       "5d": {
@@ -108,7 +108,7 @@
       }
     },
     "high_accuracy_add": {
-      "count": 1214,
+      "count": 1216,
       "1d": {
         "samples": 1211,
         "mean_pct": 4.67,
@@ -175,56 +175,6 @@
     }
   },
   "events": [
-    {
-      "stock_id": "6775",
-      "name": "穎台科技",
-      "event_date": "20260901",
-      "trigger_pct_proxy": 34.79,
-      "event_vwap": 39.6,
-      "event_volume_lots": 2392.956,
-      "volume_multiple": 16.68,
-      "prior_range_pct": 7.58,
-      "mature_5d": true,
-      "return_1d_pct": 14.65,
-      "return_3d_pct": -0.2,
-      "return_5d_pct": 10.2,
-      "return_10d_pct": -1.59,
-      "return_20d_pct": 5.93,
-      "max_5d_pct": 21.72,
-      "min_5d_pct": -2.78,
-      "broker_signal": {
-        "qualified_brokers": 20,
-        "new_build_count": 0,
-        "multi_build": false,
-        "high_accuracy_add": true,
-        "largest_capital_share_pct": 21.9
-      }
-    },
-    {
-      "stock_id": "6868",
-      "name": "采威國際",
-      "event_date": "20260901",
-      "trigger_pct_proxy": 15.38,
-      "event_vwap": 28.68,
-      "event_volume_lots": 68.0,
-      "volume_multiple": 6.47,
-      "prior_range_pct": 7.04,
-      "mature_5d": true,
-      "return_1d_pct": 4.81,
-      "return_3d_pct": 2.93,
-      "return_5d_pct": -10.18,
-      "return_10d_pct": -3.7,
-      "return_20d_pct": -12.1,
-      "max_5d_pct": 5.82,
-      "min_5d_pct": -15.45,
-      "broker_signal": {
-        "qualified_brokers": 3,
-        "new_build_count": 2,
-        "multi_build": false,
-        "high_accuracy_add": true,
-        "largest_capital_share_pct": 100.0
-      }
-    },
     {
       "stock_id": "6849",
       "name": "奇鼎科技",
@@ -2561,7 +2511,7 @@
       "prior_range_pct": 14.66,
       "mature_5d": false,
       "return_1d_pct": 4.84,
-      "return_3d_pct": null,
+      "return_3d_pct": 1.1,
       "return_5d_pct": null,
       "return_10d_pct": null,
       "return_20d_pct": null,
@@ -2635,7 +2585,7 @@
       "volume_multiple": 13.0,
       "prior_range_pct": 15.62,
       "mature_5d": false,
-      "return_1d_pct": null,
+      "return_1d_pct": 8.47,
       "return_3d_pct": null,
       "return_5d_pct": null,
       "return_10d_pct": null,
@@ -2660,7 +2610,7 @@
       "volume_multiple": 12.91,
       "prior_range_pct": 18.98,
       "mature_5d": false,
-      "return_1d_pct": null,
+      "return_1d_pct": 12.36,
       "return_3d_pct": null,
       "return_5d_pct": null,
       "return_10d_pct": null,
@@ -2673,6 +2623,56 @@
         "multi_build": false,
         "high_accuracy_add": false,
         "largest_capital_share_pct": 100
+      }
+    },
+    {
+      "stock_id": "6744",
+      "name": "豐技生技",
+      "event_date": "20261204",
+      "trigger_pct_proxy": 17.75,
+      "event_vwap": 12.34,
+      "event_volume_lots": 99.669,
+      "volume_multiple": 5.85,
+      "prior_range_pct": 10.19,
+      "mature_5d": false,
+      "return_1d_pct": null,
+      "return_3d_pct": null,
+      "return_5d_pct": null,
+      "return_10d_pct": null,
+      "return_20d_pct": null,
+      "max_5d_pct": null,
+      "min_5d_pct": null,
+      "broker_signal": {
+        "qualified_brokers": 2,
+        "new_build_count": 0,
+        "multi_build": false,
+        "high_accuracy_add": true,
+        "largest_capital_share_pct": 100
+      }
+    },
+    {
+      "stock_id": "7943",
+      "name": "鴻璟科技",
+      "event_date": "20261204",
+      "trigger_pct_proxy": 17.55,
+      "event_vwap": 49.9,
+      "event_volume_lots": 161.179,
+      "volume_multiple": 3.77,
+      "prior_range_pct": 17.0,
+      "mature_5d": false,
+      "return_1d_pct": null,
+      "return_3d_pct": null,
+      "return_5d_pct": null,
+      "return_10d_pct": null,
+      "return_20d_pct": null,
+      "max_5d_pct": null,
+      "min_5d_pct": null,
+      "broker_signal": {
+        "qualified_brokers": 11,
+        "new_build_count": 0,
+        "multi_build": false,
+        "high_accuracy_add": true,
+        "largest_capital_share_pct": 46.5
       }
     }
   ]
