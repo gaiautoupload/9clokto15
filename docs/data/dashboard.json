@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "market_time": "2026-12-04T14:29:47+08:00",
+  "market_time": "2026-12-04T14:40:19+08:00",
   "broker_data_date": "20261203",
   "trigger_pct": 15.0,
   "new_listing_trigger_pct": 5.0,
@@ -9,139 +9,21 @@
     {
       "stock_id": "6744",
       "name": "豐技生技",
-      "price": 12.9,
-      "volume_lots": 93.959,
-      "change_pct": 15.08,
+      "price": 12.8,
+      "volume_lots": 97.009,
+      "change_pct": 14.18,
       "event_id": "20261204-6744",
       "trigger_ts": "2026-12-04T14:05:35+08:00",
       "trigger_price": 12.9,
+      "trigger_pct": 15.07582515611061,
       "max_pct": 15.08,
-      "breakout_setup": {
-        "range_high": 11.9,
-        "range_low": 10.8,
-        "range_pct": 10.185185185185187,
-        "median_volume_lots": 17.023,
-        "prior_max_jump_pct": 4.598737601442737,
-        "atr14": 0.532,
-        "structure_levels": [
-          {
-            "price": 14.7,
-            "weight": 24,
-            "sources": [
-              "波段低點",
-              "波段高點"
-            ],
-            "touches": 20,
-            "score": 100
-          },
-          {
-            "price": 14.43,
-            "weight": 8,
-            "sources": [
-              "波段低點"
-            ],
-            "touches": 17,
-            "score": 100
-          },
-          {
-            "price": 13.98,
-            "weight": 16,
-            "sources": [
-              "波段高點",
-              "波段低點"
-            ],
-            "touches": 13,
-            "score": 100
-          },
-          {
-            "price": 11.91,
-            "weight": 8,
-            "sources": [
-              "波段高點",
-              "箱型上緣",
-              "20日VWAP"
-            ],
-            "touches": 9,
-            "score": 100
-          },
-          {
-            "price": 15.0,
-            "weight": 4,
-            "sources": [
-              "波段高點"
-            ],
-            "touches": 8,
-            "score": 92
-          },
-          {
-            "price": 11.11,
-            "weight": 4,
-            "sources": [
-              "波段低點",
-              "5日VWAP"
-            ],
-            "touches": 9,
-            "score": 92
-          },
-          {
-            "price": 15.5,
-            "weight": 6,
-            "sources": [
-              "波段高點"
-            ],
-            "touches": 3,
-            "score": 83
-          },
-          {
-            "price": 10.8,
-            "weight": 4,
-            "sources": [
-              "箱型下緣"
-            ],
-            "touches": 5,
-            "score": 77
-          },
-          {
-            "price": 11.6,
-            "weight": 2,
-            "sources": [
-              "波段高點"
-            ],
-            "touches": 9,
-            "score": 76
-          },
-          {
-            "price": 11.35,
-            "weight": 2,
-            "sources": [
-              "波段低點"
-            ],
-            "touches": 12,
-            "score": 76
-          },
-          {
-            "price": 12.4,
-            "weight": 2,
-            "sources": [
-              "波段低點"
-            ],
-            "touches": 7,
-            "score": 71
-          }
-        ]
-      },
+      "tracking_age": 0,
+      "above_threshold": false,
       "strategy_type": "EXTREME_RADAR",
       "mandatory_strategy": true,
       "new_listing": false,
       "listing_session": 1380,
-      "listing_signal": false,
-      "signal_level": "MANDATORY",
       "tail_routes": [],
-      "tail_features": {
-        "qualified_brokers": 7,
-        "largest_capital_share_pct": 71.88,
-        "recent_builder_count": 6
-      },
       "chip_status": "CHIP_SUPPORT",
       "evidence": {
         "positive_top5": 5,
@@ -714,8 +596,6 @@
           "active_sessions": 7
         }
       ],
-      "tracking_age": 0,
-      "above_threshold": true,
       "action_plan": {
         "state": "ENTRY",
         "label": "必買首筆",
@@ -4528,7 +4408,7 @@
       "stock_id": "7865",
       "name": "金聯成",
       "price": 31.45,
-      "volume_lots": 3.105,
+      "volume_lots": 3.155,
       "change_pct": -0.06,
       "event_id": "20261201-7865",
       "trigger_ts": "2026-12-01T13:06:54+08:00",
@@ -6419,7 +6299,7 @@
       "stock_id": "7754",
       "name": "安基生技",
       "price": 61.4,
-      "volume_lots": 217.169,
+      "volume_lots": 217.619,
       "change_pct": -1.48,
       "event_id": "20261111-7754",
       "trigger_ts": "2026-11-11T11:48:39+08:00",
@@ -8931,9 +8811,9 @@
     {
       "stock_id": "7974",
       "name": "數聯資安",
-      "price": 195.5,
-      "volume_lots": 426.529,
-      "change_pct": 43.11,
+      "price": 195.0,
+      "volume_lots": 427.539,
+      "change_pct": 42.74,
       "event_id": "NEW-20261202-7974",
       "trigger_ts": "2026-12-02T09:00:08+08:00",
       "trigger_price": 131.0,
@@ -15240,7 +15120,7 @@
       "stock_id": "7975",
       "name": "佳宸",
       "price": 1005.0,
-      "volume_lots": 34.59,
+      "volume_lots": 34.641,
       "change_pct": -2.88,
       "event_id": "NEW-20261202-7975",
       "trigger_ts": "2026-12-02T09:00:08+08:00",
