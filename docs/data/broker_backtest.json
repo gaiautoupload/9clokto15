@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T18:21:11+08:00",
+  "generated_at": "2026-12-07T18:21:18+08:00",
   "point_in_time": true,
   "broker_data_cutoff": "事件日前一完整交易日",
   "definitions": {
@@ -9,17 +9,17 @@
   },
   "groups": {
     "all_first_breakouts": {
-      "count": 2068,
+      "count": 2069,
       "1d": {
-        "samples": 2063,
+        "samples": 2065,
         "mean_pct": 4.66,
-        "median_pct": 2.91,
-        "win_rate_pct": 68.2
+        "median_pct": 2.89,
+        "win_rate_pct": 68.1
       },
       "3d": {
-        "samples": 2056,
-        "mean_pct": 3.51,
-        "median_pct": 0.38,
+        "samples": 2058,
+        "mean_pct": 3.5,
+        "median_pct": 0.36,
         "win_rate_pct": 51.7
       },
       "5d": {
@@ -110,13 +110,13 @@
     "high_accuracy_add": {
       "count": 1216,
       "1d": {
-        "samples": 1211,
-        "mean_pct": 4.67,
-        "median_pct": 3.15,
+        "samples": 1213,
+        "mean_pct": 4.66,
+        "median_pct": 3.13,
         "win_rate_pct": 69.1
       },
       "3d": {
-        "samples": 1207,
+        "samples": 1208,
         "mean_pct": 3.75,
         "median_pct": 0.43,
         "win_rate_pct": 52.4
@@ -175,31 +175,6 @@
     }
   },
   "events": [
-    {
-      "stock_id": "6849",
-      "name": "奇鼎科技",
-      "event_date": "20260901",
-      "trigger_pct_proxy": 18.67,
-      "event_vwap": 143.71,
-      "event_volume_lots": 428.155,
-      "volume_multiple": 3.23,
-      "prior_range_pct": 15.48,
-      "mature_5d": true,
-      "return_1d_pct": 4.79,
-      "return_3d_pct": 3.08,
-      "return_5d_pct": 6.69,
-      "return_10d_pct": 37.3,
-      "return_20d_pct": 27.76,
-      "max_5d_pct": 10.99,
-      "min_5d_pct": -2.23,
-      "broker_signal": {
-        "qualified_brokers": 50,
-        "new_build_count": 0,
-        "multi_build": false,
-        "high_accuracy_add": true,
-        "largest_capital_share_pct": 10.4
-      }
-    },
     {
       "stock_id": "7853",
       "name": "政美應用",
@@ -2536,7 +2511,7 @@
       "prior_range_pct": 11.14,
       "mature_5d": false,
       "return_1d_pct": 3.3,
-      "return_3d_pct": null,
+      "return_3d_pct": -8.57,
       "return_5d_pct": null,
       "return_10d_pct": null,
       "return_20d_pct": null,
@@ -2561,7 +2536,7 @@
       "prior_range_pct": 9.91,
       "mature_5d": false,
       "return_1d_pct": 10.91,
-      "return_3d_pct": null,
+      "return_3d_pct": -0.66,
       "return_5d_pct": null,
       "return_10d_pct": null,
       "return_20d_pct": null,
@@ -2635,7 +2610,7 @@
       "volume_multiple": 5.85,
       "prior_range_pct": 10.19,
       "mature_5d": false,
-      "return_1d_pct": null,
+      "return_1d_pct": 0.97,
       "return_3d_pct": null,
       "return_5d_pct": null,
       "return_10d_pct": null,
@@ -2660,7 +2635,7 @@
       "volume_multiple": 3.77,
       "prior_range_pct": 17.0,
       "mature_5d": false,
-      "return_1d_pct": null,
+      "return_1d_pct": -0.72,
       "return_3d_pct": null,
       "return_5d_pct": null,
       "return_10d_pct": null,
@@ -2673,6 +2648,31 @@
         "multi_build": false,
         "high_accuracy_add": true,
         "largest_capital_share_pct": 46.5
+      }
+    },
+    {
+      "stock_id": "7885",
+      "name": "宏羚",
+      "event_date": "20261207",
+      "trigger_pct_proxy": 20.59,
+      "event_vwap": 23.0,
+      "event_volume_lots": 70.761,
+      "volume_multiple": 23.58,
+      "prior_range_pct": 10.28,
+      "mature_5d": false,
+      "return_1d_pct": null,
+      "return_3d_pct": null,
+      "return_5d_pct": null,
+      "return_10d_pct": null,
+      "return_20d_pct": null,
+      "max_5d_pct": null,
+      "min_5d_pct": null,
+      "broker_signal": {
+        "qualified_brokers": 0,
+        "new_build_count": 0,
+        "multi_build": false,
+        "high_accuracy_add": false,
+        "largest_capital_share_pct": 100
       }
     }
   ]
