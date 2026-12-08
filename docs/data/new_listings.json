@@ -1,16 +1,32 @@
 {
   "summary": {
-    "event_count": 359,
-    "mature_20d_count": 346,
-    "twenty_day_mean_pct": 2.94,
-    "twenty_day_median_pct": -1.47,
-    "twenty_day_win_rate_pct": 45.1,
+    "event_count": 360,
+    "mature_20d_count": 347,
+    "twenty_day_mean_pct": 2.89,
+    "twenty_day_median_pct": -1.49,
+    "twenty_day_win_rate_pct": 45.0,
     "twenty_day_80_plus_count": 6,
-    "completed_emerging_count": 186,
+    "completed_emerging_count": 187,
     "to_last_emerging_200_plus_count": 22,
     "max_before_transfer_200_plus_count": 43
   },
   "recent_events": [
+    {
+      "stock_id": "7967",
+      "name": "旭電馳*",
+      "listing_date": "20261113",
+      "event_date": "20261208",
+      "listing_session": 18,
+      "trigger_pct_proxy": 18.73,
+      "volume_multiple": 1.75,
+      "return_5d_pct": null,
+      "return_10d_pct": null,
+      "return_20d_pct": null,
+      "completed_emerging": false,
+      "last_emerging_date": null,
+      "return_to_last_emerging_pct": null,
+      "max_to_last_emerging_pct": null
+    },
     {
       "stock_id": "6623",
       "name": "施吉生技",
@@ -54,10 +70,10 @@
       "return_5d_pct": null,
       "return_10d_pct": null,
       "return_20d_pct": null,
-      "completed_emerging": false,
-      "last_emerging_date": null,
-      "return_to_last_emerging_pct": null,
-      "max_to_last_emerging_pct": null
+      "completed_emerging": true,
+      "last_emerging_date": "20261207",
+      "return_to_last_emerging_pct": 3.97,
+      "max_to_last_emerging_pct": 8.1
     },
     {
       "stock_id": "7953",
@@ -100,7 +116,7 @@
       "trigger_pct_proxy": 21.4,
       "volume_multiple": 2.51,
       "return_5d_pct": 2.15,
-      "return_10d_pct": null,
+      "return_10d_pct": 4.13,
       "return_20d_pct": null,
       "completed_emerging": false,
       "last_emerging_date": null,
@@ -116,7 +132,7 @@
       "trigger_pct_proxy": 17.73,
       "volume_multiple": 1.61,
       "return_5d_pct": -6.41,
-      "return_10d_pct": null,
+      "return_10d_pct": -17.96,
       "return_20d_pct": null,
       "completed_emerging": false,
       "last_emerging_date": null,
@@ -132,7 +148,7 @@
       "trigger_pct_proxy": 33.79,
       "volume_multiple": 2.34,
       "return_5d_pct": -14.8,
-      "return_10d_pct": null,
+      "return_10d_pct": -34.2,
       "return_20d_pct": null,
       "completed_emerging": false,
       "last_emerging_date": null,
@@ -197,7 +213,7 @@
       "volume_multiple": 2.07,
       "return_5d_pct": -3.2,
       "return_10d_pct": -8.81,
-      "return_20d_pct": null,
+      "return_20d_pct": -14.53,
       "completed_emerging": false,
       "last_emerging_date": null,
       "return_to_last_emerging_pct": null,
@@ -374,10 +390,10 @@
       "return_5d_pct": -6.68,
       "return_10d_pct": -8.43,
       "return_20d_pct": -14.56,
-      "completed_emerging": false,
-      "last_emerging_date": null,
-      "return_to_last_emerging_pct": null,
-      "max_to_last_emerging_pct": null
+      "completed_emerging": true,
+      "last_emerging_date": "20261207",
+      "return_to_last_emerging_pct": -30.35,
+      "max_to_last_emerging_pct": 7.16
     },
     {
       "stock_id": "7894",
@@ -534,10 +550,10 @@
       "return_5d_pct": -18.34,
       "return_10d_pct": -21.82,
       "return_20d_pct": -26.47,
-      "completed_emerging": true,
-      "last_emerging_date": "20261204",
-      "return_to_last_emerging_pct": -40.66,
-      "max_to_last_emerging_pct": 10.27
+      "completed_emerging": false,
+      "last_emerging_date": null,
+      "return_to_last_emerging_pct": null,
+      "max_to_last_emerging_pct": null
     },
     {
       "stock_id": "7902",
@@ -758,10 +774,10 @@
       "return_5d_pct": -1.88,
       "return_10d_pct": -4.38,
       "return_20d_pct": -3.78,
-      "completed_emerging": true,
-      "last_emerging_date": "20261204",
-      "return_to_last_emerging_pct": 17.36,
-      "max_to_last_emerging_pct": 199.78
+      "completed_emerging": false,
+      "last_emerging_date": null,
+      "return_to_last_emerging_pct": null,
+      "max_to_last_emerging_pct": null
     },
     {
       "stock_id": "7870",
@@ -1046,10 +1062,10 @@
       "return_5d_pct": -7.85,
       "return_10d_pct": -10.68,
       "return_20d_pct": -8.29,
-      "completed_emerging": false,
-      "last_emerging_date": null,
-      "return_to_last_emerging_pct": null,
-      "max_to_last_emerging_pct": null
+      "completed_emerging": true,
+      "last_emerging_date": "20261207",
+      "return_to_last_emerging_pct": -45.68,
+      "max_to_last_emerging_pct": 31.65
     },
     {
       "stock_id": "7837",
@@ -1158,10 +1174,10 @@
       "return_5d_pct": -3.59,
       "return_10d_pct": -6.55,
       "return_20d_pct": -15.2,
-      "completed_emerging": false,
-      "last_emerging_date": null,
-      "return_to_last_emerging_pct": null,
-      "max_to_last_emerging_pct": null
+      "completed_emerging": true,
+      "last_emerging_date": "20261207",
+      "return_to_last_emerging_pct": -77.75,
+      "max_to_last_emerging_pct": 8.09
     },
     {
       "stock_id": "7818",
@@ -1222,10 +1238,10 @@
       "return_5d_pct": 8.49,
       "return_10d_pct": 6.93,
       "return_20d_pct": 9.47,
-      "completed_emerging": true,
-      "last_emerging_date": "20261204",
-      "return_to_last_emerging_pct": -49.84,
-      "max_to_last_emerging_pct": 18.25
+      "completed_emerging": false,
+      "last_emerging_date": null,
+      "return_to_last_emerging_pct": null,
+      "max_to_last_emerging_pct": null
     },
     {
       "stock_id": "7813",
@@ -1590,22 +1606,6 @@
       "return_5d_pct": 9.62,
       "return_10d_pct": 10.15,
       "return_20d_pct": 10.18,
-      "completed_emerging": false,
-      "last_emerging_date": null,
-      "return_to_last_emerging_pct": null,
-      "max_to_last_emerging_pct": null
-    },
-    {
-      "stock_id": "6999",
-      "name": "瀚醫生技",
-      "listing_date": "20240731",
-      "event_date": "20240815",
-      "listing_session": 11,
-      "trigger_pct_proxy": 11.48,
-      "volume_multiple": 2.33,
-      "return_5d_pct": 1.27,
-      "return_10d_pct": 13.29,
-      "return_20d_pct": 6.09,
       "completed_emerging": false,
       "last_emerging_date": null,
       "return_to_last_emerging_pct": null,
