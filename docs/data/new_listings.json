@@ -1,16 +1,48 @@
 {
   "summary": {
-    "event_count": 361,
+    "event_count": 363,
     "mature_20d_count": 348,
     "twenty_day_mean_pct": 2.82,
     "twenty_day_median_pct": -1.56,
     "twenty_day_win_rate_pct": 44.8,
     "twenty_day_80_plus_count": 6,
-    "completed_emerging_count": 189,
+    "completed_emerging_count": 188,
     "to_last_emerging_200_plus_count": 22,
     "max_before_transfer_200_plus_count": 43
   },
   "recent_events": [
+    {
+      "stock_id": "7973",
+      "name": "數位至匯",
+      "listing_date": "20261125",
+      "event_date": "20261210",
+      "listing_session": 12,
+      "trigger_pct_proxy": 20.79,
+      "volume_multiple": 1.71,
+      "return_5d_pct": null,
+      "return_10d_pct": null,
+      "return_20d_pct": null,
+      "completed_emerging": false,
+      "last_emerging_date": null,
+      "return_to_last_emerging_pct": null,
+      "max_to_last_emerging_pct": null
+    },
+    {
+      "stock_id": "7975",
+      "name": "佳宸",
+      "listing_date": "20261201",
+      "event_date": "20261210",
+      "listing_session": 8,
+      "trigger_pct_proxy": 37.37,
+      "volume_multiple": 4.78,
+      "return_5d_pct": null,
+      "return_10d_pct": null,
+      "return_20d_pct": null,
+      "completed_emerging": false,
+      "last_emerging_date": null,
+      "return_to_last_emerging_pct": null,
+      "max_to_last_emerging_pct": null
+    },
     {
       "stock_id": "7961",
       "name": "凱智科技",
@@ -326,10 +358,10 @@
       "return_5d_pct": -5.82,
       "return_10d_pct": -8.03,
       "return_20d_pct": -12.9,
-      "completed_emerging": true,
-      "last_emerging_date": "20261208",
-      "return_to_last_emerging_pct": -18.78,
-      "max_to_last_emerging_pct": 3.35
+      "completed_emerging": false,
+      "last_emerging_date": null,
+      "return_to_last_emerging_pct": null,
+      "max_to_last_emerging_pct": null
     },
     {
       "stock_id": "7935",
@@ -566,10 +598,10 @@
       "return_5d_pct": -18.34,
       "return_10d_pct": -21.82,
       "return_20d_pct": -26.47,
-      "completed_emerging": false,
-      "last_emerging_date": null,
-      "return_to_last_emerging_pct": null,
-      "max_to_last_emerging_pct": null
+      "completed_emerging": true,
+      "last_emerging_date": "20261209",
+      "return_to_last_emerging_pct": -43.86,
+      "max_to_last_emerging_pct": 10.27
     },
     {
       "stock_id": "7902",
@@ -1030,10 +1062,10 @@
       "return_5d_pct": -2.12,
       "return_10d_pct": -2.59,
       "return_20d_pct": -7.66,
-      "completed_emerging": true,
-      "last_emerging_date": "20261208",
-      "return_to_last_emerging_pct": -33.82,
-      "max_to_last_emerging_pct": 8.85
+      "completed_emerging": false,
+      "last_emerging_date": null,
+      "return_to_last_emerging_pct": null,
+      "max_to_last_emerging_pct": null
     },
     {
       "stock_id": "7827",
@@ -1094,10 +1126,10 @@
       "return_5d_pct": 8.99,
       "return_10d_pct": 7.28,
       "return_20d_pct": 9.04,
-      "completed_emerging": true,
-      "last_emerging_date": "20261208",
-      "return_to_last_emerging_pct": -32.15,
-      "max_to_last_emerging_pct": 22.66
+      "completed_emerging": false,
+      "last_emerging_date": null,
+      "return_to_last_emerging_pct": null,
+      "max_to_last_emerging_pct": null
     },
     {
       "stock_id": "7834",
@@ -1190,10 +1222,10 @@
       "return_5d_pct": -3.59,
       "return_10d_pct": -6.55,
       "return_20d_pct": -15.2,
-      "completed_emerging": false,
-      "last_emerging_date": null,
-      "return_to_last_emerging_pct": null,
-      "max_to_last_emerging_pct": null
+      "completed_emerging": true,
+      "last_emerging_date": "20261209",
+      "return_to_last_emerging_pct": -77.86,
+      "max_to_last_emerging_pct": 8.09
     },
     {
       "stock_id": "7818",
@@ -1578,38 +1610,6 @@
       "last_emerging_date": "20251209",
       "return_to_last_emerging_pct": -41.6,
       "max_to_last_emerging_pct": 3.49
-    },
-    {
-      "stock_id": "7765",
-      "name": "中華資安",
-      "listing_date": "20240820",
-      "event_date": "20240904",
-      "listing_session": 12,
-      "trigger_pct_proxy": 10.65,
-      "volume_multiple": 2.73,
-      "return_5d_pct": -0.14,
-      "return_10d_pct": 0.52,
-      "return_20d_pct": -1.66,
-      "completed_emerging": true,
-      "last_emerging_date": "20250905",
-      "return_to_last_emerging_pct": -3.88,
-      "max_to_last_emerging_pct": 8.58
-    },
-    {
-      "stock_id": "7724",
-      "name": "諾亞克",
-      "listing_date": "20240815",
-      "event_date": "20240821",
-      "listing_session": 5,
-      "trigger_pct_proxy": 42.02,
-      "volume_multiple": 1.54,
-      "return_5d_pct": 2.7,
-      "return_10d_pct": -2.2,
-      "return_20d_pct": -15.25,
-      "completed_emerging": false,
-      "last_emerging_date": null,
-      "return_to_last_emerging_pct": null,
-      "max_to_last_emerging_pct": null
     }
   ]
 }

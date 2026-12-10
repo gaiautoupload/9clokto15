@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T00:28:58+08:00",
+  "generated_at": "2026-12-10T18:20:57+08:00",
   "status": "exploratory_hypothesis_not_out_of_sample",
   "definitions": {
     "broad_ignition": "合格留存建倉分點>=40且最大分點資金占比<=30%",
@@ -10,10 +10,10 @@
   },
   "profiles": {
     "all": {
-      "events": 2025,
-      "mean_pct": 6.19,
-      "median_pct": -1.03,
-      "win_rate_pct": 46.7,
+      "events": 2026,
+      "mean_pct": 6.17,
+      "median_pct": -1.06,
+      "win_rate_pct": 46.6,
       "return_80_plus_rate_pct": 2.8,
       "return_200_plus_count": 7
     },
@@ -34,10 +34,10 @@
       "return_200_plus_count": 2
     },
     "concentrated_control": {
-      "events": 546,
-      "mean_pct": 3.02,
-      "median_pct": -2.56,
-      "win_rate_pct": 40.7,
+      "events": 547,
+      "mean_pct": 2.95,
+      "median_pct": -2.63,
+      "win_rate_pct": 40.6,
       "return_80_plus_rate_pct": 2.0,
       "return_200_plus_count": 3
     },
@@ -50,9 +50,9 @@
       "return_200_plus_count": 2
     },
     "extreme_radar_union": {
-      "events": 959,
-      "mean_pct": 6.96,
-      "median_pct": -0.89,
+      "events": 960,
+      "mean_pct": 6.91,
+      "median_pct": -0.9,
       "win_rate_pct": 46.8,
       "return_80_plus_rate_pct": 3.0,
       "return_200_plus_count": 7
@@ -62,7 +62,7 @@
     "historical_200_plus_total": 7,
     "captured_by_union": 7,
     "recall_pct": 100.0,
-    "candidate_count": 982,
+    "candidate_count": 984,
     "precision_pct": 0.71
   },
   "extreme_200_plus": [
