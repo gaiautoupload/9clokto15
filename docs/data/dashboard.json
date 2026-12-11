@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "market_time": "2026-12-11T15:00:03+08:00",
+  "market_time": "2026-12-11T15:04:37+08:00",
   "broker_data_date": "20261210",
   "trigger_pct": 15.0,
   "new_listing_trigger_pct": 5.0,
@@ -9,9 +9,9 @@
     {
       "stock_id": "6565",
       "name": "物聯",
-      "price": 26.55,
-      "volume_lots": 1874.939,
-      "change_pct": 21.23,
+      "price": 27.55,
+      "volume_lots": 1874.944,
+      "change_pct": 25.8,
       "event_id": "20261210-6565",
       "trigger_ts": "2026-12-10T09:01:19+08:00",
       "trigger_price": 17.85,
@@ -597,9 +597,9 @@
         }
       ],
       "action_plan": {
-        "state": "ADD",
-        "label": "加碼訊號",
-        "reason": "突破下一個結構壓力，且核心庫存高於首次捕捉",
+        "state": "WAIT",
+        "label": "等待拉回",
+        "reason": "價格離開結構加碼區超過四分之三個ATR，暫不追價",
         "trial_zone_low": 17.23,
         "trial_zone_high": 17.77,
         "add_above": 26.38,
@@ -13837,7 +13837,7 @@
       "stock_id": "7961",
       "name": "凱智科技",
       "price": 46.4,
-      "volume_lots": 84.037,
+      "volume_lots": 84.038,
       "change_pct": -0.47,
       "event_id": "NEW-20261123-7961",
       "trigger_ts": "2026-11-23T09:06:11+08:00",
