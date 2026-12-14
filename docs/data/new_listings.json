@@ -1,14 +1,14 @@
 {
   "summary": {
     "event_count": 363,
-    "mature_20d_count": 348,
-    "twenty_day_mean_pct": 2.82,
-    "twenty_day_median_pct": -1.56,
-    "twenty_day_win_rate_pct": 44.8,
+    "mature_20d_count": 349,
+    "twenty_day_mean_pct": 2.8,
+    "twenty_day_median_pct": -1.64,
+    "twenty_day_win_rate_pct": 44.7,
     "twenty_day_80_plus_count": 6,
-    "completed_emerging_count": 188,
+    "completed_emerging_count": 180,
     "to_last_emerging_200_plus_count": 22,
-    "max_before_transfer_200_plus_count": 43
+    "max_before_transfer_200_plus_count": 40
   },
   "recent_events": [
     {
@@ -83,7 +83,7 @@
       "listing_session": 10,
       "trigger_pct_proxy": 22.09,
       "volume_multiple": 2.79,
-      "return_5d_pct": null,
+      "return_5d_pct": -9.31,
       "return_10d_pct": null,
       "return_20d_pct": null,
       "completed_emerging": false,
@@ -99,7 +99,7 @@
       "listing_session": 4,
       "trigger_pct_proxy": 50.06,
       "volume_multiple": 1.96,
-      "return_5d_pct": null,
+      "return_5d_pct": -28.83,
       "return_10d_pct": null,
       "return_20d_pct": null,
       "completed_emerging": false,
@@ -132,7 +132,7 @@
       "trigger_pct_proxy": 8.38,
       "volume_multiple": 8.86,
       "return_5d_pct": 4.16,
-      "return_10d_pct": null,
+      "return_10d_pct": 3.11,
       "return_20d_pct": null,
       "completed_emerging": false,
       "last_emerging_date": null,
@@ -148,7 +148,7 @@
       "trigger_pct_proxy": 26.94,
       "volume_multiple": 3.08,
       "return_5d_pct": -14.06,
-      "return_10d_pct": null,
+      "return_10d_pct": -23.44,
       "return_20d_pct": null,
       "completed_emerging": false,
       "last_emerging_date": null,
@@ -229,7 +229,7 @@
       "volume_multiple": 4.26,
       "return_5d_pct": -25.01,
       "return_10d_pct": -2.56,
-      "return_20d_pct": null,
+      "return_20d_pct": -4.94,
       "completed_emerging": false,
       "last_emerging_date": null,
       "return_to_last_emerging_pct": null,
@@ -598,10 +598,10 @@
       "return_5d_pct": -18.34,
       "return_10d_pct": -21.82,
       "return_20d_pct": -26.47,
-      "completed_emerging": true,
-      "last_emerging_date": "20261209",
-      "return_to_last_emerging_pct": -43.86,
-      "max_to_last_emerging_pct": 10.27
+      "completed_emerging": false,
+      "last_emerging_date": null,
+      "return_to_last_emerging_pct": null,
+      "max_to_last_emerging_pct": null
     },
     {
       "stock_id": "7902",
@@ -1222,10 +1222,10 @@
       "return_5d_pct": -3.59,
       "return_10d_pct": -6.55,
       "return_20d_pct": -15.2,
-      "completed_emerging": true,
-      "last_emerging_date": "20261209",
-      "return_to_last_emerging_pct": -77.86,
-      "max_to_last_emerging_pct": 8.09
+      "completed_emerging": false,
+      "last_emerging_date": null,
+      "return_to_last_emerging_pct": null,
+      "max_to_last_emerging_pct": null
     },
     {
       "stock_id": "7818",
