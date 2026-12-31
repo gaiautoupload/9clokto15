@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T18:20:50+08:00",
+  "generated_at": "2026-12-31T18:20:33+08:00",
   "point_in_time": true,
   "broker_data_cutoff": "事件日前一完整交易日",
   "definitions": {
@@ -9,40 +9,40 @@
   },
   "groups": {
     "all_first_breakouts": {
-      "count": 2097,
+      "count": 2101,
       "1d": {
-        "samples": 2093,
-        "mean_pct": 4.63,
+        "samples": 2094,
+        "mean_pct": 4.62,
         "median_pct": 2.85,
         "win_rate_pct": 68.0
       },
       "3d": {
-        "samples": 2082,
-        "mean_pct": 3.48,
+        "samples": 2090,
+        "mean_pct": 3.49,
         "median_pct": 0.35,
         "win_rate_pct": 51.5
       },
       "5d": {
-        "samples": 2077,
-        "mean_pct": 3.28,
-        "median_pct": -0.13,
-        "win_rate_pct": 49.4
+        "samples": 2080,
+        "mean_pct": 3.26,
+        "median_pct": -0.15,
+        "win_rate_pct": 49.3
       },
       "10d": {
-        "samples": 2061,
-        "mean_pct": 3.82,
+        "samples": 2066,
+        "mean_pct": 3.85,
         "median_pct": -0.93,
-        "win_rate_pct": 46.1
+        "win_rate_pct": 46.2
       },
       "20d": {
-        "samples": 2031,
+        "samples": 2033,
         "mean_pct": 6.15,
         "median_pct": -1.03,
         "win_rate_pct": 46.7
       }
     },
     "new_build": {
-      "count": 935,
+      "count": 936,
       "1d": {
         "samples": 933,
         "mean_pct": 4.72,
@@ -50,8 +50,8 @@
         "win_rate_pct": 68.4
       },
       "3d": {
-        "samples": 929,
-        "mean_pct": 3.57,
+        "samples": 932,
+        "mean_pct": 3.64,
         "median_pct": 0.35,
         "win_rate_pct": 51.7
       },
@@ -62,10 +62,10 @@
         "win_rate_pct": 51.3
       },
       "10d": {
-        "samples": 922,
-        "mean_pct": 3.7,
+        "samples": 923,
+        "mean_pct": 3.74,
         "median_pct": -0.6,
-        "win_rate_pct": 47.8
+        "win_rate_pct": 47.9
       },
       "20d": {
         "samples": 911,
@@ -108,18 +108,18 @@
       }
     },
     "high_accuracy_add": {
-      "count": 1234,
+      "count": 1235,
       "1d": {
-        "samples": 1230,
-        "mean_pct": 4.64,
-        "median_pct": 3.02,
+        "samples": 1231,
+        "mean_pct": 4.63,
+        "median_pct": 3.0,
         "win_rate_pct": 68.9
       },
       "3d": {
-        "samples": 1224,
-        "mean_pct": 3.73,
+        "samples": 1227,
+        "mean_pct": 3.69,
         "median_pct": 0.42,
-        "win_rate_pct": 52.2
+        "win_rate_pct": 52.1
       },
       "5d": {
         "samples": 1222,
@@ -128,15 +128,15 @@
         "win_rate_pct": 49.5
       },
       "10d": {
-        "samples": 1209,
-        "mean_pct": 4.64,
-        "median_pct": -1.0,
-        "win_rate_pct": 46.3
+        "samples": 1213,
+        "mean_pct": 4.69,
+        "median_pct": -0.93,
+        "win_rate_pct": 46.5
       },
       "20d": {
-        "samples": 1188,
+        "samples": 1189,
         "mean_pct": 6.63,
-        "median_pct": -1.04,
+        "median_pct": -0.99,
         "win_rate_pct": 47.0
       }
     },
@@ -175,106 +175,6 @@
     }
   },
   "events": [
-    {
-      "stock_id": "2255",
-      "name": "凱銳光電",
-      "event_date": "20260911",
-      "trigger_pct_proxy": 17.65,
-      "event_vwap": 15.57,
-      "event_volume_lots": 194.389,
-      "volume_multiple": 8.22,
-      "prior_range_pct": 13.36,
-      "mature_5d": true,
-      "return_1d_pct": 10.53,
-      "return_3d_pct": 9.38,
-      "return_5d_pct": 9.31,
-      "return_10d_pct": 23.12,
-      "return_20d_pct": -1.03,
-      "max_5d_pct": 17.21,
-      "min_5d_pct": 4.05,
-      "broker_signal": {
-        "qualified_brokers": 9,
-        "new_build_count": 3,
-        "multi_build": false,
-        "high_accuracy_add": false,
-        "largest_capital_share_pct": 71.8
-      }
-    },
-    {
-      "stock_id": "7779",
-      "name": "鍇睿國際",
-      "event_date": "20260911",
-      "trigger_pct_proxy": 24.75,
-      "event_vwap": 17.01,
-      "event_volume_lots": 186.117,
-      "volume_multiple": 16.69,
-      "prior_range_pct": 6.0,
-      "mature_5d": true,
-      "return_1d_pct": 5.47,
-      "return_3d_pct": 8.05,
-      "return_5d_pct": 21.46,
-      "return_10d_pct": 25.22,
-      "return_20d_pct": 15.4,
-      "max_5d_pct": 25.51,
-      "min_5d_pct": 2.29,
-      "broker_signal": {
-        "qualified_brokers": 2,
-        "new_build_count": 1,
-        "multi_build": false,
-        "high_accuracy_add": false,
-        "largest_capital_share_pct": 100.0
-      }
-    },
-    {
-      "stock_id": "7850",
-      "name": "寶泰生醫",
-      "event_date": "20260911",
-      "trigger_pct_proxy": 19.41,
-      "event_vwap": 15.25,
-      "event_volume_lots": 600.643,
-      "volume_multiple": 5.21,
-      "prior_range_pct": 12.96,
-      "mature_5d": true,
-      "return_1d_pct": 3.61,
-      "return_3d_pct": -1.57,
-      "return_5d_pct": 8.2,
-      "return_10d_pct": 17.51,
-      "return_20d_pct": 87.48,
-      "max_5d_pct": 12.46,
-      "min_5d_pct": -3.28,
-      "broker_signal": {
-        "qualified_brokers": 20,
-        "new_build_count": 0,
-        "multi_build": false,
-        "high_accuracy_add": true,
-        "largest_capital_share_pct": 25.6
-      }
-    },
-    {
-      "stock_id": "6580",
-      "name": "台睿",
-      "event_date": "20260914",
-      "trigger_pct_proxy": 25.68,
-      "event_vwap": 14.94,
-      "event_volume_lots": 704.594,
-      "volume_multiple": 14.12,
-      "prior_range_pct": 6.5,
-      "mature_5d": true,
-      "return_1d_pct": -0.27,
-      "return_3d_pct": -6.43,
-      "return_5d_pct": 1.94,
-      "return_10d_pct": 2.54,
-      "return_20d_pct": -10.04,
-      "max_5d_pct": 9.44,
-      "min_5d_pct": -7.63,
-      "broker_signal": {
-        "qualified_brokers": 12,
-        "new_build_count": 2,
-        "multi_build": true,
-        "high_accuracy_add": true,
-        "largest_capital_share_pct": 29.6
-      }
-    },
     {
       "stock_id": "6677",
       "name": "瑩碩生技",
@@ -1789,7 +1689,7 @@
       "return_3d_pct": 1.1,
       "return_5d_pct": 1.14,
       "return_10d_pct": -3.96,
-      "return_20d_pct": null,
+      "return_20d_pct": -3.87,
       "max_5d_pct": 10.5,
       "min_5d_pct": -1.53,
       "broker_signal": {
@@ -1839,7 +1739,7 @@
       "return_3d_pct": -0.66,
       "return_5d_pct": -2.25,
       "return_10d_pct": 3.23,
-      "return_20d_pct": null,
+      "return_20d_pct": 5.98,
       "max_5d_pct": 12.94,
       "min_5d_pct": -4.61,
       "broker_signal": {
@@ -2163,7 +2063,7 @@
       "return_1d_pct": 3.09,
       "return_3d_pct": -0.96,
       "return_5d_pct": 2.61,
-      "return_10d_pct": null,
+      "return_10d_pct": -3.38,
       "return_20d_pct": null,
       "max_5d_pct": 7.86,
       "min_5d_pct": -7.02,
@@ -2188,7 +2088,7 @@
       "return_1d_pct": 1.45,
       "return_3d_pct": -1.48,
       "return_5d_pct": 10.73,
-      "return_10d_pct": null,
+      "return_10d_pct": 0.24,
       "return_20d_pct": null,
       "max_5d_pct": 16.31,
       "min_5d_pct": -5.76,
@@ -2213,7 +2113,7 @@
       "return_1d_pct": 14.98,
       "return_3d_pct": 27.11,
       "return_5d_pct": 24.11,
-      "return_10d_pct": null,
+      "return_10d_pct": 29.12,
       "return_20d_pct": null,
       "max_5d_pct": 40.76,
       "min_5d_pct": 2.31,
@@ -2238,7 +2138,7 @@
       "return_1d_pct": 13.3,
       "return_3d_pct": 13.58,
       "return_5d_pct": 7.25,
-      "return_10d_pct": null,
+      "return_10d_pct": 36.16,
       "return_20d_pct": null,
       "max_5d_pct": 28.15,
       "min_5d_pct": 1.32,
@@ -2263,7 +2163,7 @@
       "return_1d_pct": -3.05,
       "return_3d_pct": -5.38,
       "return_5d_pct": -1.61,
-      "return_10d_pct": null,
+      "return_10d_pct": 15.81,
       "return_20d_pct": null,
       "max_5d_pct": 4.33,
       "min_5d_pct": -10.91,
@@ -2384,14 +2284,14 @@
       "event_volume_lots": 136.0,
       "volume_multiple": 7.77,
       "prior_range_pct": 8.26,
-      "mature_5d": false,
+      "mature_5d": true,
       "return_1d_pct": 5.61,
       "return_3d_pct": 2.08,
-      "return_5d_pct": null,
+      "return_5d_pct": 10.74,
       "return_10d_pct": null,
       "return_20d_pct": null,
-      "max_5d_pct": null,
-      "min_5d_pct": null,
+      "max_5d_pct": 13.78,
+      "min_5d_pct": -0.64,
       "broker_signal": {
         "qualified_brokers": 1,
         "new_build_count": 0,
@@ -2409,14 +2309,14 @@
       "event_volume_lots": 73.3,
       "volume_multiple": 5.09,
       "prior_range_pct": 19.25,
-      "mature_5d": false,
+      "mature_5d": true,
       "return_1d_pct": -12.32,
       "return_3d_pct": -16.52,
-      "return_5d_pct": null,
+      "return_5d_pct": -14.82,
       "return_10d_pct": null,
       "return_20d_pct": null,
-      "max_5d_pct": null,
-      "min_5d_pct": null,
+      "max_5d_pct": -10.03,
+      "min_5d_pct": -17.4,
       "broker_signal": {
         "qualified_brokers": 1,
         "new_build_count": 0,
@@ -2434,14 +2334,14 @@
       "event_volume_lots": 203.029,
       "volume_multiple": 15.03,
       "prior_range_pct": 19.27,
-      "mature_5d": false,
+      "mature_5d": true,
       "return_1d_pct": -6.45,
       "return_3d_pct": -14.01,
-      "return_5d_pct": null,
+      "return_5d_pct": -16.13,
       "return_10d_pct": null,
       "return_20d_pct": null,
-      "max_5d_pct": null,
-      "min_5d_pct": null,
+      "max_5d_pct": 6.11,
+      "min_5d_pct": -17.66,
       "broker_signal": {
         "qualified_brokers": 2,
         "new_build_count": 0,
@@ -2461,7 +2361,7 @@
       "prior_range_pct": 17.5,
       "mature_5d": false,
       "return_1d_pct": -6.92,
-      "return_3d_pct": null,
+      "return_3d_pct": -8.12,
       "return_5d_pct": null,
       "return_10d_pct": null,
       "return_20d_pct": null,
@@ -2486,7 +2386,7 @@
       "prior_range_pct": 9.28,
       "mature_5d": false,
       "return_1d_pct": 1.92,
-      "return_3d_pct": null,
+      "return_3d_pct": 2.13,
       "return_5d_pct": null,
       "return_10d_pct": null,
       "return_20d_pct": null,
@@ -2511,7 +2411,7 @@
       "prior_range_pct": 15.9,
       "mature_5d": false,
       "return_1d_pct": -5.11,
-      "return_3d_pct": null,
+      "return_3d_pct": -8.6,
       "return_5d_pct": null,
       "return_10d_pct": null,
       "return_20d_pct": null,
@@ -2536,7 +2436,7 @@
       "prior_range_pct": 15.2,
       "mature_5d": false,
       "return_1d_pct": -9.22,
-      "return_3d_pct": null,
+      "return_3d_pct": -16.11,
       "return_5d_pct": null,
       "return_10d_pct": null,
       "return_20d_pct": null,
@@ -2561,7 +2461,7 @@
       "prior_range_pct": 12.55,
       "mature_5d": false,
       "return_1d_pct": 25.05,
-      "return_3d_pct": null,
+      "return_3d_pct": 87.81,
       "return_5d_pct": null,
       "return_10d_pct": null,
       "return_20d_pct": null,
@@ -2586,7 +2486,7 @@
       "prior_range_pct": 8.01,
       "mature_5d": false,
       "return_1d_pct": 6.98,
-      "return_3d_pct": null,
+      "return_3d_pct": 3.85,
       "return_5d_pct": null,
       "return_10d_pct": null,
       "return_20d_pct": null,
@@ -2611,7 +2511,7 @@
       "prior_range_pct": 18.36,
       "mature_5d": false,
       "return_1d_pct": -0.33,
-      "return_3d_pct": null,
+      "return_3d_pct": -2.75,
       "return_5d_pct": null,
       "return_10d_pct": null,
       "return_20d_pct": null,
@@ -2636,7 +2536,7 @@
       "prior_range_pct": 12.04,
       "mature_5d": false,
       "return_1d_pct": -6.84,
-      "return_3d_pct": null,
+      "return_3d_pct": -9.41,
       "return_5d_pct": null,
       "return_10d_pct": null,
       "return_20d_pct": null,
@@ -2660,7 +2560,7 @@
       "volume_multiple": 2.28,
       "prior_range_pct": 12.93,
       "mature_5d": false,
-      "return_1d_pct": null,
+      "return_1d_pct": -3.75,
       "return_3d_pct": null,
       "return_5d_pct": null,
       "return_10d_pct": null,
@@ -2673,6 +2573,106 @@
         "multi_build": false,
         "high_accuracy_add": true,
         "largest_capital_share_pct": 14.4
+      }
+    },
+    {
+      "stock_id": "4765",
+      "name": "磐采",
+      "event_date": "20261231",
+      "trigger_pct_proxy": 15.38,
+      "event_vwap": 11.86,
+      "event_volume_lots": 92.0,
+      "volume_multiple": 6.34,
+      "prior_range_pct": 10.33,
+      "mature_5d": false,
+      "return_1d_pct": null,
+      "return_3d_pct": null,
+      "return_5d_pct": null,
+      "return_10d_pct": null,
+      "return_20d_pct": null,
+      "max_5d_pct": null,
+      "min_5d_pct": null,
+      "broker_signal": {
+        "qualified_brokers": 0,
+        "new_build_count": 0,
+        "multi_build": false,
+        "high_accuracy_add": false,
+        "largest_capital_share_pct": 100
+      }
+    },
+    {
+      "stock_id": "6595",
+      "name": "光禹國際",
+      "event_date": "20261231",
+      "trigger_pct_proxy": 15.56,
+      "event_vwap": 27.75,
+      "event_volume_lots": 44.017,
+      "volume_multiple": 2.67,
+      "prior_range_pct": 17.8,
+      "mature_5d": false,
+      "return_1d_pct": null,
+      "return_3d_pct": null,
+      "return_5d_pct": null,
+      "return_10d_pct": null,
+      "return_20d_pct": null,
+      "max_5d_pct": null,
+      "min_5d_pct": null,
+      "broker_signal": {
+        "qualified_brokers": 3,
+        "new_build_count": 0,
+        "multi_build": false,
+        "high_accuracy_add": false,
+        "largest_capital_share_pct": 89.8
+      }
+    },
+    {
+      "stock_id": "7748",
+      "name": "鑫囍創業",
+      "event_date": "20261231",
+      "trigger_pct_proxy": 23.33,
+      "event_vwap": 13.64,
+      "event_volume_lots": 73.1,
+      "volume_multiple": 73100.0,
+      "prior_range_pct": 4.17,
+      "mature_5d": false,
+      "return_1d_pct": null,
+      "return_3d_pct": null,
+      "return_5d_pct": null,
+      "return_10d_pct": null,
+      "return_20d_pct": null,
+      "max_5d_pct": null,
+      "min_5d_pct": null,
+      "broker_signal": {
+        "qualified_brokers": 2,
+        "new_build_count": 1,
+        "multi_build": false,
+        "high_accuracy_add": true,
+        "largest_capital_share_pct": 99.5
+      }
+    },
+    {
+      "stock_id": "7833",
+      "name": "綠岩能源",
+      "event_date": "20261231",
+      "trigger_pct_proxy": 20.3,
+      "event_vwap": 14.37,
+      "event_volume_lots": 127.15,
+      "volume_multiple": 8.59,
+      "prior_range_pct": 12.5,
+      "mature_5d": false,
+      "return_1d_pct": null,
+      "return_3d_pct": null,
+      "return_5d_pct": null,
+      "return_10d_pct": null,
+      "return_20d_pct": null,
+      "max_5d_pct": null,
+      "min_5d_pct": null,
+      "broker_signal": {
+        "qualified_brokers": 2,
+        "new_build_count": 0,
+        "multi_build": false,
+        "high_accuracy_add": false,
+        "largest_capital_share_pct": 93.7
       }
     }
   ]

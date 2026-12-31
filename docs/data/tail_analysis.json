@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T18:20:52+08:00",
+  "generated_at": "2026-12-31T18:20:34+08:00",
   "status": "exploratory_hypothesis_not_out_of_sample",
   "definitions": {
     "broad_ignition": "合格留存建倉分點>=40且最大分點資金占比<=30%",
@@ -10,7 +10,7 @@
   },
   "profiles": {
     "all": {
-      "events": 2031,
+      "events": 2033,
       "mean_pct": 6.15,
       "median_pct": -1.03,
       "win_rate_pct": 46.7,
@@ -62,7 +62,7 @@
     "historical_200_plus_total": 7,
     "captured_by_union": 7,
     "recall_pct": 100.0,
-    "candidate_count": 997,
+    "candidate_count": 1001,
     "precision_pct": 0.7
   },
   "extreme_200_plus": [
